@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A gold spade on the felt-green adaptive icon background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M54,30 C54,30 34,48 34,60 C34,68 40,72 46,72 C50,72 52,70 53,68 C52,74 49,78 44,80 L64,80 C59,78 56,74 55,68 C56,70 58,72 62,72 C68,72 74,68 74,60 C74,48 54,30 54,30 Z" />
+</vector>
